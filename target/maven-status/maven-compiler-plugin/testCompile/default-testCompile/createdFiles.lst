@@ -1,0 +1,11 @@
+com\Spotify\outh2\pojo\ExternalUrls.class
+com\Spotify\outh2\api\RestResource.class
+com\Spotify\outh2\api\applicationApi\PlaylistApi.class
+com\Spotify\outh2\api\TokenManager.class
+com\Spotify\outh2\pojo\Tracks.class
+com\Spotify\outh2\api\SpecBuilder.class
+com\Spotify\outh2\pojo\Owner.class
+com\Spotify\outh2\pojo\Followers.class
+com\Spotify\outh2\pojo\Playlist.class
+com\Spotify\outh2\tests\PlaylistTests.class
+com\Spotify\outh2\pojo\ExternalUrls__1.class
